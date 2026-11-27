@@ -33,7 +33,7 @@ bool esFechaValida(int d, int m, int a) {
 
 int main() {
     int diaN, mesN, anioN;
-    int diaA = 8, mesA = 7, anioA = 2026; // Fecha actual para el ejercicio
+    int diaA = 26, mesA = 11, anioA = 2026; // Fecha actual para el ejercicio
 
     // ====================================================================
     // REGLA OBLIGATORIA (EVITA EL PLAGIO):
@@ -59,7 +59,7 @@ int main() {
     }
 
     cout << "\n[SISTEMA] Fecha de hoy: " << diaA << "/" << mesA << "/" << anioA << endl;
-    cout << "[SISTEMA] Edad calculada: " << edad << " anos." << endl;
+    cout << "[SISTEMA] Edad calculada: " << edad << " anios." << endl;
     cout << "=====================================================" << endl;
 
     return 0;

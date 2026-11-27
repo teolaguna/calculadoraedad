@@ -39,7 +39,7 @@ try:
             edad -= 1
 
         print(f"\n[SISTEMA] Fecha de hoy: {diaA}/{mesA}/{anioA}")
-        print(f"[SISTEMA] Edad calculada: {edad} anos.")
+        print(f"[SISTEMA] Edad calculada: {edad} años.")
 
 except ValueError:
     print("[ERROR] Deben ingresar numeros enteros.")
